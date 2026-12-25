@@ -1,46 +1,52 @@
 {
   "authors": [
     {
+      "author_link": "",
       "id": "max",
-      "title": "Max",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/max/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/max\/manifest.json",
+      "title": "Max"
     },
     {
+      "author_link": "",
       "id": "razor",
-      "title": "Razor",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/razor/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/razor\/manifest.json",
+      "title": "Razor"
     },
     {
+      "author_link": "",
       "id": "yagelon",
-      "title": "Yagelon",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/yagelon/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/yagelon\/manifest.json",
+      "title": "Yagelon"
     },
     {
+      "author_link": "",
       "id": "kasais",
-      "title": "Kasais",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/kasais/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/kasais\/manifest.json",
+      "title": "Kasais"
     },
     {
+      "author_link": "",
       "id": "slava",
-      "title": "Slava",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/slava/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/slava\/manifest.json",
+      "title": "Slava"
     },
     {
+      "author_link": "",
       "id": "mcq",
-      "title": "Mcq",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/mcq/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/mcq\/manifest.json",
+      "title": "Mcq"
     },
     {
+      "author_link": "",
       "id": "svarchick",
-      "title": "Svar",
-      "manifest_url": "https://cdn.jsdelivr.net/gh/Smitsteep/dune-builds-sega-pvp@main/authors/svarchick/manifest.json",
-      "author_link": ""
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/Smitsteep\/dune-builds-sega-pvp@main\/authors\/svarchick\/manifest.json",
+      "title": "Svar"
+    },
+    {
+      "author_link": "",
+      "id": "emperor",
+      "manifest_url": "https:\/\/cdn.jsdelivr.net\/gh\/smitsteep\/dune-builds-sega-pvp@main\/authors\/emperor\/manifest.json",
+      "title": "Emperor"
     }
   ]
 }
